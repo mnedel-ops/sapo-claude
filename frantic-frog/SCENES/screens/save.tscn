@@ -1,0 +1,180 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://THEMES/section_save.tres" id="1_ew2gi"]
+[ext_resource type="Script" path="res://SCRIPTS/screens/save.gd" id="2_4einq"]
+[ext_resource type="Texture2D" path="res://ENTITIES/main.png" id="3_5up4y"]
+[ext_resource type="PackedScene" path="res://SCENES/components/ui_button.tscn" id="4_xib6p"]
+[ext_resource type="Script" path="res://SCRIPTS/components/ui_button.gd" id="5_6hqdj"]
+[ext_resource type="Texture2D" path="res://ENTITIES/ICON/Voltar.png" id="6_q8gmi"]
+[ext_resource type="Texture2D" path="res://ENTITIES/ICON/House.png" id="7_4xssx"]
+
+[node name="Save" type="Control" unique_id=2140564698]
+layout_mode = 3
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("1_ew2gi")
+script = ExtResource("2_4einq")
+state_id = 6
+
+[node name="Background" type="TextureRect" parent="." unique_id=1179713204]
+modulate = Color(0.75, 0.75, 0.75, 1)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("3_5up4y")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="TitleLabel" type="Label" parent="." unique_id=1485063484]
+layout_mode = 0
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -280.0
+offset_top = 22.0
+offset_right = 280.0
+offset_bottom = 82.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_type_variation = &"LabelTitle"
+text = "Escolher Arquivo"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BtnVoltar" type="Button" parent="." unique_id=1083195379 instance=ExtResource("4_xib6p")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(80, 50)
+layout_mode = 0
+offset_left = 14.0
+offset_top = 14.0
+offset_right = 104.0
+offset_bottom = 86.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+theme_type_variation = &"ButtonOrange"
+script = ExtResource("5_6hqdj")
+icon_texture = ExtResource("6_q8gmi")
+
+[node name="BtnHome" type="Button" parent="." unique_id=2145349967 instance=ExtResource("4_xib6p")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(80, 50)
+layout_mode = 0
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -104.0
+offset_top = 14.0
+offset_right = -14.0
+offset_bottom = 86.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+theme_type_variation = &"ButtonOrange"
+script = ExtResource("5_6hqdj")
+icon_texture = ExtResource("7_4xssx")
+
+[node name="Slot0" type="Button" parent="." unique_id=429169513 instance=ExtResource("4_xib6p")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(80, 50)
+layout_mode = 0
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -330.0
+offset_top = 125.0
+offset_right = 240.0
+offset_bottom = 235.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+theme_type_variation = &"ButtonWood"
+script = ExtResource("5_6hqdj")
+label_text = "Arquivo 1"
+sub_text = "Vazio"
+
+[node name="Delete0" type="Button" parent="." unique_id=969223755 instance=ExtResource("4_xib6p")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(80, 50)
+layout_mode = 0
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 255.0
+offset_top = 150.0
+offset_right = 405.0
+offset_bottom = 210.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+theme_type_variation = &"ButtonRed"
+script = ExtResource("5_6hqdj")
+label_text = "Apagar"
+
+[node name="Slot1" type="Button" parent="." unique_id=1351311323 instance=ExtResource("4_xib6p")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(80, 50)
+layout_mode = 0
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -330.0
+offset_top = 255.0
+offset_right = 240.0
+offset_bottom = 365.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+theme_type_variation = &"ButtonWood"
+script = ExtResource("5_6hqdj")
+label_text = "Arquivo 2"
+sub_text = "Vazio"
+
+[node name="Delete1" type="Button" parent="." unique_id=1462782867 instance=ExtResource("4_xib6p")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(80, 50)
+layout_mode = 0
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 255.0
+offset_top = 280.0
+offset_right = 405.0
+offset_bottom = 340.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+theme_type_variation = &"ButtonRed"
+script = ExtResource("5_6hqdj")
+label_text = "Apagar"
+
+[node name="Slot2" type="Button" parent="." unique_id=783633491 instance=ExtResource("4_xib6p")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(80, 50)
+layout_mode = 0
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -330.0
+offset_top = 385.0
+offset_right = 240.0
+offset_bottom = 495.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+theme_type_variation = &"ButtonWood"
+script = ExtResource("5_6hqdj")
+label_text = "Arquivo 3"
+sub_text = "Vazio"
+
+[node name="Delete2" type="Button" parent="." unique_id=1614840327 instance=ExtResource("4_xib6p")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(80, 50)
+layout_mode = 0
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 255.0
+offset_top = 410.0
+offset_right = 405.0
+offset_bottom = 470.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+theme_type_variation = &"ButtonRed"
+script = ExtResource("5_6hqdj")
+label_text = "Apagar"

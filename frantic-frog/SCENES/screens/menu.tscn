@@ -1,0 +1,113 @@
+[gd_scene format=3 uid="uid://ymxlvustmju2"]
+
+[ext_resource type="Theme" path="res://THEMES/section_menu.tres" id="1_ochlo"]
+[ext_resource type="Script" uid="uid://d2ikxlolvs1h0" path="res://SCRIPTS/screens/menu.gd" id="2_l6ovu"]
+[ext_resource type="Texture2D" uid="uid://d0l3rl81xgw0m" path="res://ENTITIES/main.png" id="3_a2cj6"]
+[ext_resource type="Texture2D" uid="uid://bay7kv6p4l7ax" path="res://ENTITIES/Marca.png" id="4_c3u6l"]
+[ext_resource type="PackedScene" path="res://SCENES/components/ui_button.tscn" id="5_iccok"]
+[ext_resource type="Texture2D" uid="uid://cc3lqr8rn7cdo" path="res://ENTITIES/ICON/Play.png" id="7_xtyus"]
+[ext_resource type="Texture2D" uid="uid://cxvp5tybkrxjs" path="res://ENTITIES/ICON/Gear.png" id="8_w8l3n"]
+[ext_resource type="Texture2D" uid="uid://6hpdxhk8efb7" path="res://ENTITIES/ICON/AmigoAlbum.png" id="9_c8snd"]
+[ext_resource type="Texture2D" uid="uid://4xv1sotwekbr" path="res://ENTITIES/ICON/InimigoAlbum.png" id="10_4t46d"]
+
+[node name="Menu" type="Control" unique_id=387825623]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("1_ochlo")
+script = ExtResource("2_l6ovu")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1266340344]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("3_a2cj6")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Logo" type="TextureRect" parent="." unique_id=1070528310]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("4_c3u6l")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="BtnJogar" parent="." unique_id=1083195379 instance=ExtResource("5_iccok")]
+unique_name_in_owner = true
+layout_mode = 0
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -330.0
+offset_top = 202.0
+offset_right = -51.0
+offset_bottom = 294.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(139.5, 46)
+label_text = "Jogar"
+icon_texture = ExtResource("7_xtyus")
+
+[node name="BtnConfig" parent="." unique_id=861780610 instance=ExtResource("5_iccok")]
+unique_name_in_owner = true
+layout_mode = 0
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -330.0
+offset_top = 306.0
+offset_right = -51.0
+offset_bottom = 384.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(139.5, 39)
+theme_type_variation = &"ButtonBlue"
+label_text = "Configurações"
+icon_texture = ExtResource("8_w8l3n")
+
+[node name="BtnSair" parent="." unique_id=1509803102 instance=ExtResource("5_iccok")]
+unique_name_in_owner = true
+layout_mode = 0
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -330.0
+offset_top = 392.0
+offset_right = -51.0
+offset_bottom = 470.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(139.5, 39)
+theme_type_variation = &"ButtonRed"
+label_text = "Sair"
+
+[node name="BtnAliados" parent="." unique_id=1736493956 instance=ExtResource("5_iccok")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 37.0
+offset_top = 209.0
+offset_right = 312.0
+offset_bottom = 319.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(137.5, 55)
+theme_type_variation = &"ButtonOrange"
+label_text = "Álbum 1"
+sub_text = "Insetos Amigos"
+icon_texture = ExtResource("9_c8snd")
+
+[node name="BtnAdversarios" parent="." unique_id=2062025120 instance=ExtResource("5_iccok")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 37.0
+offset_top = 335.0
+offset_right = 312.0
+offset_bottom = 443.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(137.5, 54)
+theme_type_variation = &"ButtonPurple"
+label_text = "Álbum 2"
+sub_text = "Chefes Derrotados"
+icon_texture = ExtResource("10_4t46d")

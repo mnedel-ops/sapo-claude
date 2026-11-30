@@ -1,0 +1,100 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://THEMES/section_result.tres" id="1_33xcv"]
+[ext_resource type="Script" path="res://SCRIPTS/screens/result.gd" id="2_sjftd"]
+[ext_resource type="Texture2D" path="res://ENTITIES/main.png" id="3_hywht"]
+[ext_resource type="PackedScene" path="res://SCENES/components/ui_button.tscn" id="4_g2otp"]
+[ext_resource type="Script" path="res://SCRIPTS/components/ui_button.gd" id="5_17q2n"]
+[ext_resource type="Texture2D" path="res://ENTITIES/ICON/House.png" id="6_nmmjj"]
+
+[node name="Result" type="Control" unique_id=308975063]
+layout_mode = 3
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("1_33xcv")
+script = ExtResource("2_sjftd")
+state_id = 10
+
+[node name="Background" type="TextureRect" parent="." unique_id=1612271495]
+unique_name_in_owner = true
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("3_hywht")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="TitleLabel" type="Label" parent="." unique_id=790904004]
+unique_name_in_owner = true
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -450.0
+offset_top = -195.0
+offset_right = 450.0
+offset_bottom = -45.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_type_variation = &"LabelResultWin"
+text = "Vitória!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="InsectsLabel" type="Label" parent="." unique_id=1143806475]
+unique_name_in_owner = true
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -300.0
+offset_top = -35.0
+offset_right = 300.0
+offset_bottom = 15.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "0/10 insetos"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BtnRepetir" type="Button" parent="." unique_id=1083195379 instance=ExtResource("4_g2otp")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(80, 50)
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -320.0
+offset_top = 55.0
+offset_right = -20.0
+offset_bottom = 145.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+script = ExtResource("5_17q2n")
+label_text = "Jogar de novo"
+
+[node name="BtnMenu" type="Button" parent="." unique_id=222491982 instance=ExtResource("4_g2otp")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(80, 50)
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 20.0
+offset_top = 55.0
+offset_right = 320.0
+offset_bottom = 145.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+theme_type_variation = &"ButtonPurple"
+script = ExtResource("5_17q2n")
+label_text = "Menu"
+icon_texture = ExtResource("6_nmmjj")

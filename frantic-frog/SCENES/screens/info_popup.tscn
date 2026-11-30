@@ -1,0 +1,85 @@
+[gd_scene format=3 uid="uid://x8rvnfe73x50"]
+
+[ext_resource type="Theme" path="res://THEMES/section_info.tres" id="1_emix6"]
+[ext_resource type="Script" uid="uid://dkxlih3b6cwdv" path="res://SCRIPTS/screens/info_popup.gd" id="2_mxh6f"]
+[ext_resource type="PackedScene" uid="uid://wdcre1as4h6r" path="res://SCENES/components/ui_button.tscn" id="3_alhdo"]
+
+[node name="InfoPopup" type="Control" unique_id=1019934449]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("1_emix6")
+script = ExtResource("2_mxh6f")
+state_id = 3
+overlay = true
+
+[node name="Dim" type="Panel" parent="." unique_id=446292403]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_type_variation = &"PanelDim"
+
+[node name="Box" type="Panel" parent="." unique_id=1705086467]
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -320.0
+offset_top = -180.0
+offset_right = 320.0
+offset_bottom = 180.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_type_variation = &"PanelWood"
+
+[node name="TitleLabel" type="Label" parent="Box" unique_id=594495137]
+unique_name_in_owner = true
+layout_mode = 0
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -280.0
+offset_top = 22.0
+offset_right = 280.0
+offset_bottom = 82.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_type_variation = &"LabelTitle"
+text = "Título"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BodyLabel" type="Label" parent="Box" unique_id=273258721]
+unique_name_in_owner = true
+layout_mode = 0
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -270.0
+offset_top = 95.0
+offset_right = 270.0
+offset_bottom = 245.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 24
+text = "Texto"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="BtnFechar" parent="Box" unique_id=1083195379 instance=ExtResource("3_alhdo")]
+unique_name_in_owner = true
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -120.0
+offset_top = -92.0
+offset_right = 120.0
+offset_bottom = -22.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(120, 35)
+label_text = "Fechar"

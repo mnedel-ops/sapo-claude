@@ -1,0 +1,98 @@
+[gd_scene format=3 uid="uid://bmyopaxa2sjv"]
+
+[ext_resource type="Theme" uid="uid://p6276fnpr36h" path="res://THEMES/base.tres" id="1_htxhm"]
+[ext_resource type="Script" uid="uid://dkwrw2fpiwq14" path="res://main.gd" id="2_jq2sk"]
+[ext_resource type="PackedScene" path="res://SCENES/screens/start_loading.tscn" id="3_4k2k6"]
+[ext_resource type="PackedScene" uid="uid://ymxlvustmju2" path="res://SCENES/screens/menu.tscn" id="6_facbu"]
+[ext_resource type="PackedScene" path="res://SCENES/screens/settings.tscn" id="9_h8e4i"]
+[ext_resource type="PackedScene" path="res://SCENES/screens/album.tscn" id="12_d2t1y"]
+[ext_resource type="PackedScene" path="res://SCENES/screens/save.tscn" id="15_qnost"]
+[ext_resource type="PackedScene" path="res://SCENES/screens/loading.tscn" id="18_0cbny"]
+[ext_resource type="PackedScene" path="res://SCENES/screens/hud.tscn" id="21_blkrb"]
+[ext_resource type="PackedScene" path="res://SCENES/screens/result.tscn" id="24_4w656"]
+[ext_resource type="PackedScene" path="res://SCENES/screens/pause.tscn" id="27_vke2r"]
+[ext_resource type="PackedScene" uid="uid://x8rvnfe73x50" path="res://SCENES/screens/info_popup.tscn" id="30_rm4vd"]
+
+[node name="Main" type="Control" unique_id=1112474601]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_htxhm")
+script = ExtResource("2_jq2sk")
+
+[node name="StartLoading" parent="." unique_id=952070518 instance=ExtResource("3_4k2k6")]
+layout_mode = 1
+anchors_preset = 15
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Menu" parent="." unique_id=387825623 instance=ExtResource("6_facbu")]
+layout_mode = 1
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Settings" parent="." unique_id=1186179107 instance=ExtResource("9_h8e4i")]
+layout_mode = 1
+anchors_preset = 15
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="AlbumAliados" parent="." unique_id=1452704193 instance=ExtResource("12_d2t1y")]
+layout_mode = 1
+anchors_preset = 15
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="AlbumAdversarios" parent="." unique_id=1308147643 instance=ExtResource("12_d2t1y")]
+layout_mode = 1
+anchors_preset = 15
+grow_horizontal = 2
+grow_vertical = 2
+kind = 1
+state_id = 5
+
+[node name="Save" parent="." unique_id=2140564698 instance=ExtResource("15_qnost")]
+layout_mode = 1
+anchors_preset = 15
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Loading" parent="." unique_id=1325418628 instance=ExtResource("18_0cbny")]
+layout_mode = 1
+anchors_preset = 15
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HUD" parent="." unique_id=1191815112 instance=ExtResource("21_blkrb")]
+layout_mode = 1
+anchors_preset = 15
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Vitoria" parent="." unique_id=308975063 instance=ExtResource("24_4w656")]
+layout_mode = 1
+anchors_preset = 15
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Derrota" parent="." unique_id=1316985810 instance=ExtResource("24_4w656")]
+layout_mode = 1
+anchors_preset = 15
+grow_horizontal = 2
+grow_vertical = 2
+won = false
+state_id = 11
+
+[node name="Pause" parent="." unique_id=1886393360 instance=ExtResource("27_vke2r")]
+layout_mode = 1
+anchors_preset = 15
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="InfoPopup" parent="." unique_id=1019934449 instance=ExtResource("30_rm4vd")]
+layout_mode = 1
+grow_horizontal = 2
+grow_vertical = 2

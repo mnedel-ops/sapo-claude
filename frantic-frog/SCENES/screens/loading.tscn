@@ -1,0 +1,74 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://THEMES/section_loading.tres" id="1_6blxx"]
+[ext_resource type="Script" path="res://SCRIPTS/screens/loading.gd" id="2_hq10l"]
+[ext_resource type="Texture2D" path="res://ENTITIES/background.png" id="3_5j7dw"]
+
+[node name="Loading" type="Control" unique_id=1325418628]
+layout_mode = 3
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("1_6blxx")
+script = ExtResource("2_hq10l")
+state_id = 7
+
+[node name="Background" type="TextureRect" parent="." unique_id=1755274108]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("3_5j7dw")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="TipLabel" type="Label" parent="." unique_id=1982910750]
+unique_name_in_owner = true
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -430.0
+offset_top = -40.0
+offset_right = 430.0
+offset_bottom = 80.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 26
+text = "Dica"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="StatusLabel" type="Label" parent="." unique_id=624814931]
+unique_name_in_owner = true
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -250.0
+offset_top = -109.0
+offset_right = 250.0
+offset_bottom = -75.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 20
+text = "Carregando ..."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LoadBar" type="ProgressBar" parent="." unique_id=314739638]
+unique_name_in_owner = true
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -170.0
+offset_top = -65.0
+offset_right = 170.0
+offset_bottom = -35.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2

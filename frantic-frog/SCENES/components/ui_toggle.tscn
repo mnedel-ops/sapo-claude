@@ -1,0 +1,37 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://SCRIPTS/components/ui_toggle.gd" id="1_3leq6"]
+
+[node name="UIToggle" type="Button" unique_id=1076493407]
+custom_minimum_size = Vector2(120, 100)
+offset_right = 300.0
+offset_bottom = 130.0
+focus_mode = 0
+toggle_mode = true
+script = ExtResource("1_3leq6")
+
+[node name="Icon" type="TextureRect" parent="." unique_id=307994382]
+layout_mode = 0
+mouse_filter = 2
+
+[node name="Label" type="Label" parent="." unique_id=1177223293]
+layout_mode = 0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SubLabel" type="Label" parent="." unique_id=1055671059]
+visible = false
+layout_mode = 0
+theme_type_variation = &"LabelSmall"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Track" type="Panel" parent="." unique_id=1751399262]
+layout_mode = 0
+mouse_filter = 2
+theme_type_variation = &"SwitchTrackOff"
+
+[node name="Knob" type="Panel" parent="Track" unique_id=937490418]
+layout_mode = 0
+mouse_filter = 2
+theme_type_variation = &"SwitchKnob"

@@ -1,0 +1,66 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://THEMES/section_start_loading.tres" id="1_uje7x"]
+[ext_resource type="Script" path="res://SCRIPTS/screens/start_loading.gd" id="2_v2dri"]
+[ext_resource type="Texture2D" path="res://ENTITIES/firstLoadBackground.png" id="3_b5oie"]
+[ext_resource type="Texture2D" path="res://ENTITIES/Marca.png" id="4_ggtnh"]
+
+[node name="StartLoading" type="Control" unique_id=952070518]
+layout_mode = 3
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("1_uje7x")
+script = ExtResource("2_v2dri")
+state_id = 0
+
+[node name="Background" type="TextureRect" parent="." unique_id=1728297779]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("3_b5oie")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Logo" type="TextureRect" parent="." unique_id=1203657990]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("4_ggtnh")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="StatusLabel" type="Label" parent="." unique_id=1495194987]
+unique_name_in_owner = true
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -250.0
+offset_top = -96.0
+offset_right = 250.0
+offset_bottom = -62.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Carregando ..."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LoadBar" type="ProgressBar" parent="." unique_id=1694095983]
+unique_name_in_owner = true
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -165.5
+offset_top = -62.0
+offset_right = 165.5
+offset_bottom = -35.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+show_percentage = false

@@ -1,0 +1,148 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://THEMES/section_pause.tres" id="1_ntape"]
+[ext_resource type="Script" path="res://SCRIPTS/screens/pause.gd" id="2_qjm5o"]
+[ext_resource type="PackedScene" path="res://SCENES/components/ui_button.tscn" id="3_ncikx"]
+[ext_resource type="Script" path="res://SCRIPTS/components/ui_button.gd" id="4_hp7e3"]
+[ext_resource type="Texture2D" path="res://ENTITIES/ICON/Gear.png" id="5_hxba2"]
+
+[node name="Pause" type="Control" unique_id=1886393360]
+layout_mode = 3
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("1_ntape")
+script = ExtResource("2_qjm5o")
+state_id = 9
+overlay = true
+
+[node name="Dim" type="Panel" parent="." unique_id=36106411]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_type_variation = &"PanelDim"
+
+[node name="Box" type="Panel" parent="." unique_id=37160030]
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -400.0
+offset_top = -195.0
+offset_right = 400.0
+offset_bottom = 195.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_type_variation = &"PanelWood"
+
+[node name="PauseTitle" type="Label" parent="Box" unique_id=1914419926]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 22.0
+offset_right = 340.0
+offset_bottom = 78.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_type_variation = &"LabelTitle"
+text = "Pause"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BtnContinuar" type="Button" parent="Box" unique_id=1083195379 instance=ExtResource("3_ncikx")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(80, 50)
+layout_mode = 0
+offset_left = 40.0
+offset_top = 92.0
+offset_right = 340.0
+offset_bottom = 152.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+script = ExtResource("4_hp7e3")
+label_text = "Continuar"
+
+[node name="BtnConfig" type="Button" parent="Box" unique_id=120572487 instance=ExtResource("3_ncikx")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(80, 50)
+layout_mode = 0
+offset_left = 40.0
+offset_top = 162.0
+offset_right = 340.0
+offset_bottom = 222.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+theme_type_variation = &"ButtonBlue"
+script = ExtResource("4_hp7e3")
+label_text = "Configurações"
+icon_texture = ExtResource("5_hxba2")
+
+[node name="BtnReiniciar" type="Button" parent="Box" unique_id=1676842989 instance=ExtResource("3_ncikx")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(80, 50)
+layout_mode = 0
+offset_left = 40.0
+offset_top = 232.0
+offset_right = 340.0
+offset_bottom = 292.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+theme_type_variation = &"ButtonOrange"
+script = ExtResource("4_hp7e3")
+label_text = "Reiniciar"
+
+[node name="BtnSair" type="Button" parent="Box" unique_id=866957669 instance=ExtResource("3_ncikx")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(80, 50)
+layout_mode = 0
+offset_left = 40.0
+offset_top = 302.0
+offset_right = 340.0
+offset_bottom = 362.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+theme_type_variation = &"ButtonRed"
+script = ExtResource("4_hp7e3")
+label_text = "Sair"
+
+[node name="ProgressTitle" type="Label" parent="Box" unique_id=1739511288]
+layout_mode = 0
+offset_left = 420.0
+offset_top = 22.0
+offset_right = 760.0
+offset_bottom = 78.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_type_variation = &"LabelTitle"
+text = "Progresso"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ProgressLabel" type="Label" parent="Box" unique_id=4379911]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 420.0
+offset_top = 120.0
+offset_right = 760.0
+offset_bottom = 164.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "0/10 insetos"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ProgressBar" type="ProgressBar" parent="Box" unique_id=419994010]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 440.0
+offset_top = 180.0
+offset_right = 740.0
+offset_bottom = 210.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2

@@ -1,0 +1,71 @@
+[gd_resource type="Theme" format=3]
+
+[ext_resource type="FontFile" path="res://ENTITIES/FONT/super-comic-font/SuperComic-qZg62.ttf" id="1_22si2"]
+[ext_resource type="Texture2D" path="res://ENTITIES/barraLoad.png" id="2_klhwf"]
+[ext_resource type="Texture2D" path="res://ENTITIES/BarraProgresso.png" id="3_0u2ht"]
+
+[sub_resource type="FontVariation" id="FontVariation_gih0e"]
+base_font = ExtResource("1_22si2")
+spacing_glyph = 2
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_goa6i"]
+texture = ExtResource("2_klhwf")
+texture_margin_left = 10.0
+texture_margin_right = 10.0
+expand_margin_left = 5.0
+expand_margin_top = 5.0
+expand_margin_right = 5.0
+expand_margin_bottom = 5.0
+region_rect = Rect2(73, 74, 403, 82)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_moe4v"]
+texture = ExtResource("3_0u2ht")
+texture_margin_left = 12.0
+texture_margin_right = 12.0
+region_rect = Rect2(20, 31, 257, 65)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vguis"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+bg_color = Color(0.08, 0.1, 0.05, 0.85)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_right = 9
+corner_radius_bottom_left = 9
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5pvds"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+bg_color = Color(0.43529412, 0.8784314, 0.22745098, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.1764706, 0.47843137, 0.07058824, 1)
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_right = 9
+corner_radius_bottom_left = 9
+
+[resource]
+ProgressBar/colors/font_color = Color(1, 1, 1, 1)
+ProgressBar/colors/font_outline_color = Color(0, 0, 0, 0.9)
+ProgressBar/constants/outline_size = 6
+ProgressBar/font_sizes/font_size = 24
+ProgressBar/fonts/font = SubResource("FontVariation_gih0e")
+ProgressBar/styles/background = SubResource("StyleBoxTexture_goa6i")
+ProgressBar/styles/fill = SubResource("StyleBoxTexture_moe4v")
+ProgressBarSmall/base_type = &"ProgressBar"
+ProgressBarSmall/constants/outline_size = 4
+ProgressBarSmall/font_sizes/font_size = 14
+ProgressBarSmall/styles/background = SubResource("StyleBoxFlat_vguis")
+ProgressBarSmall/styles/fill = SubResource("StyleBoxFlat_5pvds")

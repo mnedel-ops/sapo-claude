@@ -1,0 +1,208 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://THEMES/section_hud.tres" id="1_cl3nh"]
+[ext_resource type="Script" path="res://SCRIPTS/screens/hud.gd" id="2_p2k7d"]
+[ext_resource type="Texture2D" path="res://ENTITIES/main.png" id="3_vta0t"]
+[ext_resource type="Texture2D" path="res://icon.svg" id="4_5dux2"]
+[ext_resource type="PackedScene" path="res://SCENES/components/ui_button.tscn" id="5_7p6ux"]
+[ext_resource type="Script" path="res://SCRIPTS/components/ui_button.gd" id="6_w3r3s"]
+[ext_resource type="Texture2D" path="res://ENTITIES/ICON/Gear.png" id="7_i4nyp"]
+[ext_resource type="Script" path="res://SCRIPTS/components/virtual_joystick.gd" id="8_vt4m3"]
+
+[node name="HUD" type="Control" unique_id=1191815112]
+layout_mode = 3
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("1_cl3nh")
+script = ExtResource("2_p2k7d")
+state_id = 8
+
+[node name="Background" type="TextureRect" parent="." unique_id=2019938404]
+modulate = Color(0.9, 0.9, 0.9, 1)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("3_vta0t")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Life1" type="TextureRect" parent="." unique_id=1848185061]
+unique_name_in_owner = true
+modulate = Color(0.4, 1, 0.4, 1)
+layout_mode = 0
+offset_left = 14.0
+offset_top = 12.0
+offset_right = 70.0
+offset_bottom = 68.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("4_5dux2")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Life2" type="TextureRect" parent="." unique_id=1104874985]
+unique_name_in_owner = true
+modulate = Color(0.4, 1, 0.4, 1)
+layout_mode = 0
+offset_left = 76.0
+offset_top = 12.0
+offset_right = 132.0
+offset_bottom = 68.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("4_5dux2")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Life3" type="TextureRect" parent="." unique_id=1681749642]
+unique_name_in_owner = true
+modulate = Color(0.4, 1, 0.4, 1)
+layout_mode = 0
+offset_left = 138.0
+offset_top = 12.0
+offset_right = 194.0
+offset_bottom = 68.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("4_5dux2")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="InsectLabel" type="Label" parent="." unique_id=1814204734]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 14.0
+offset_top = 74.0
+offset_right = 124.0
+offset_bottom = 110.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "0/10"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="InsectBar" type="ProgressBar" parent="." unique_id=695596485]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 14.0
+offset_top = 114.0
+offset_right = 204.0
+offset_bottom = 132.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_type_variation = &"ProgressBarSmall"
+show_percentage = false
+
+[node name="BtnPause" type="Button" parent="." unique_id=1083195379 instance=ExtResource("5_7p6ux")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(80, 50)
+layout_mode = 0
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -90.0
+offset_top = 14.0
+offset_right = -14.0
+offset_bottom = 90.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+theme_type_variation = &"ButtonOrange"
+script = ExtResource("6_w3r3s")
+icon_texture = ExtResource("7_i4nyp")
+
+[node name="Joystick" type="Control" parent="." unique_id=783668201]
+unique_name_in_owner = true
+anchors_preset = 0
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 30.0
+offset_top = -200.0
+offset_right = 200.0
+offset_bottom = -30.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("8_vt4m3")
+
+[node name="BtnTongue" type="Button" parent="." unique_id=1505803717 instance=ExtResource("5_7p6ux")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(80, 50)
+layout_mode = 0
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -140.0
+offset_top = -150.0
+offset_right = -20.0
+offset_bottom = -30.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+theme_type_variation = &"ButtonRed"
+script = ExtResource("6_w3r3s")
+label_text = "Língua"
+
+[node name="BtnJump" type="Button" parent="." unique_id=1688652635 instance=ExtResource("5_7p6ux")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(80, 50)
+layout_mode = 0
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -270.0
+offset_top = -190.0
+offset_right = -150.0
+offset_bottom = -70.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+theme_type_variation = &"ButtonGreen"
+script = ExtResource("6_w3r3s")
+label_text = "Pular"
+
+[node name="DebugBar" type="Control" parent="." unique_id=1855379971]
+unique_name_in_owner = true
+anchors_preset = 0
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -190.0
+offset_top = 14.0
+offset_right = 190.0
+offset_bottom = 74.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="BtnDebugInsect" type="Button" parent="DebugBar" unique_id=2143752724 instance=ExtResource("5_7p6ux")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(80, 50)
+layout_mode = 0
+offset_right = 180.0
+offset_bottom = 56.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+theme_type_variation = &"ButtonBlue"
+script = ExtResource("6_w3r3s")
+label_text = "+ Inseto"
+
+[node name="BtnDebugLife" type="Button" parent="DebugBar" unique_id=2120848812 instance=ExtResource("5_7p6ux")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(80, 50)
+layout_mode = 0
+offset_left = 200.0
+offset_right = 380.0
+offset_bottom = 56.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+theme_type_variation = &"ButtonRed"
+script = ExtResource("6_w3r3s")
+label_text = "- Vida"

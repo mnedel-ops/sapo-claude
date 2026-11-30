@@ -1,0 +1,179 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://THEMES/section_settings.tres" id="1_grxad"]
+[ext_resource type="Script" path="res://SCRIPTS/screens/settings.gd" id="2_wnnds"]
+[ext_resource type="Texture2D" path="res://ENTITIES/background.png" id="3_c7k8i"]
+[ext_resource type="PackedScene" path="res://SCENES/components/ui_button.tscn" id="4_00l2c"]
+[ext_resource type="Script" path="res://SCRIPTS/components/ui_button.gd" id="5_oa0q5"]
+[ext_resource type="Texture2D" path="res://ENTITIES/ICON/Voltar.png" id="6_002ok"]
+[ext_resource type="Texture2D" path="res://ENTITIES/ICON/House.png" id="7_5u1yc"]
+[ext_resource type="PackedScene" path="res://SCENES/components/ui_toggle.tscn" id="8_lf3pn"]
+[ext_resource type="Script" path="res://SCRIPTS/components/ui_toggle.gd" id="9_phvjs"]
+
+[node name="Settings" type="Control" unique_id=1186179107]
+layout_mode = 3
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("1_grxad")
+script = ExtResource("2_wnnds")
+state_id = 2
+
+[node name="Background" type="TextureRect" parent="." unique_id=1199016596]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("3_c7k8i")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="TopBar" type="Panel" parent="." unique_id=1892099270]
+layout_mode = 0
+anchor_right = 1.0
+offset_bottom = 100.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_type_variation = &"PanelBar"
+
+[node name="TitleLabel" type="Label" parent="." unique_id=467845579]
+layout_mode = 0
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -260.0
+offset_top = 22.0
+offset_right = 260.0
+offset_bottom = 82.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_type_variation = &"LabelTitle"
+text = "Configurações"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BtnVoltar" type="Button" parent="." unique_id=1083195379 instance=ExtResource("4_00l2c")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(80, 50)
+layout_mode = 0
+offset_left = 14.0
+offset_top = 14.0
+offset_right = 214.0
+offset_bottom = 86.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+theme_type_variation = &"ButtonBlue"
+script = ExtResource("5_oa0q5")
+label_text = "Voltar"
+icon_texture = ExtResource("6_002ok")
+
+[node name="BtnMenu" type="Button" parent="." unique_id=762959503 instance=ExtResource("4_00l2c")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(80, 50)
+layout_mode = 0
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -214.0
+offset_top = 14.0
+offset_right = -14.0
+offset_bottom = 86.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+theme_type_variation = &"ButtonPurple"
+script = ExtResource("5_oa0q5")
+label_text = "Menu"
+icon_texture = ExtResource("7_5u1yc")
+
+[node name="ToggleSfx" type="Button" parent="." unique_id=1870990214 instance=ExtResource("8_lf3pn")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(120, 100)
+layout_mode = 0
+offset_left = 30.0
+offset_top = 150.0
+offset_right = 330.0
+offset_bottom = 290.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+theme_type_variation = &"ButtonCream"
+toggle_mode = true
+script = ExtResource("9_phvjs")
+label_text = "Efeitos de Áudio"
+
+[node name="ToggleMusic" type="Button" parent="." unique_id=2144686152 instance=ExtResource("8_lf3pn")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(120, 100)
+layout_mode = 0
+offset_left = 360.0
+offset_top = 150.0
+offset_right = 660.0
+offset_bottom = 290.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+theme_type_variation = &"ButtonCream"
+toggle_mode = true
+script = ExtResource("9_phvjs")
+label_text = "Música"
+
+[node name="BtnControles" type="Button" parent="." unique_id=1160288766 instance=ExtResource("4_00l2c")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(80, 50)
+layout_mode = 0
+offset_left = 690.0
+offset_top = 150.0
+offset_right = 990.0
+offset_bottom = 290.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+theme_type_variation = &"ButtonOrange"
+script = ExtResource("5_oa0q5")
+label_text = "Controles"
+
+[node name="BtnDocumentos" type="Button" parent="." unique_id=1273450145 instance=ExtResource("4_00l2c")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(80, 50)
+layout_mode = 0
+offset_left = 30.0
+offset_top = 330.0
+offset_right = 330.0
+offset_bottom = 420.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+theme_type_variation = &"ButtonBlue"
+script = ExtResource("5_oa0q5")
+label_text = "Documentos"
+
+[node name="BtnTermos" type="Button" parent="." unique_id=2034640780 instance=ExtResource("4_00l2c")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(80, 50)
+layout_mode = 0
+offset_left = 360.0
+offset_top = 330.0
+offset_right = 660.0
+offset_bottom = 420.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+theme_type_variation = &"ButtonPurple"
+script = ExtResource("5_oa0q5")
+label_text = "Termos de Uso"
+
+[node name="BtnRedes" type="Button" parent="." unique_id=885676952 instance=ExtResource("4_00l2c")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(80, 50)
+layout_mode = 0
+offset_left = 690.0
+offset_top = 330.0
+offset_right = 990.0
+offset_bottom = 420.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+theme_type_variation = &"ButtonGreen"
+script = ExtResource("5_oa0q5")
+label_text = "Redes Sociais"

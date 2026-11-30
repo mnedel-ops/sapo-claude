@@ -1,0 +1,30 @@
+[gd_resource type="Theme" format=3]
+
+[ext_resource type="FontFile" path="res://ENTITIES/FONT/super-comic-font/SuperComic-qZg62.ttf" id="1_gp2fd"]
+
+[sub_resource type="FontVariation" id="FontVariation_8wupd"]
+base_font = ExtResource("1_gp2fd")
+spacing_glyph = 2
+
+[resource]
+Label/colors/font_color = Color(1, 1, 1, 1)
+Label/colors/font_outline_color = Color(0, 0, 0, 0.9)
+Label/constants/outline_size = 8
+Label/font_sizes/font_size = 28
+Label/fonts/font = SubResource("FontVariation_8wupd")
+LabelDark/base_type = &"Label"
+LabelDark/colors/font_color = Color(0.2901961, 0.16862746, 0.07058824, 1)
+LabelDark/constants/outline_size = 0
+LabelDark/font_sizes/font_size = 20
+LabelHint/base_type = &"Label"
+LabelHint/colors/font_color = Color(1, 1, 1, 1)
+LabelHint/constants/outline_size = 5
+LabelHint/font_sizes/font_size = 16
+LabelSmall/base_type = &"Label"
+LabelSmall/colors/font_color = Color(1, 1, 1, 1)
+LabelSmall/constants/outline_size = 5
+LabelSmall/font_sizes/font_size = 18
+LabelTitle/base_type = &"Label"
+LabelTitle/colors/font_color = Color(1, 0.827451, 0.3019608, 1)
+LabelTitle/constants/outline_size = 10
+LabelTitle/font_sizes/font_size = 48

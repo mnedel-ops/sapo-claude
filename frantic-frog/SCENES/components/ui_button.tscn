@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://wdcre1as4h6r"]
+
+[ext_resource type="Script" uid="uid://bwefoab38he14" path="res://SCRIPTS/components/ui_button.gd" id="1_aguhv"]
+
+[node name="UIButton" type="Button" unique_id=2006285490]
+custom_minimum_size = Vector2(80, 50)
+offset_right = 260.0
+offset_bottom = 80.0
+pivot_offset = Vector2(130, 40)
+focus_mode = 0
+script = ExtResource("1_aguhv")
+
+[node name="Icon" type="TextureRect" parent="." unique_id=310196776]
+visible = false
+layout_mode = 0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="." unique_id=964296231]
+layout_mode = 0
+offset_left = 12.0
+offset_right = 248.0
+offset_bottom = 80.0
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="SubLabel" type="Label" parent="." unique_id=1368828720]
+visible = false
+layout_mode = 0
+theme_type_variation = &"LabelSmall"
+horizontal_alignment = 1
+vertical_alignment = 1
